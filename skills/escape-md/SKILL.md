@@ -1,6 +1,6 @@
 ---
 name: escape-md
-description: Turn a story and a list of puzzles into a printable escape-room kit for home: numbered envelope fronts, clue cards, a cut-out cipher wheel, lock code cards, a host guide with the solution chain and hints, and a final reveal card, as one HTML file the user prints or saves as PDF. Use when the user wants an escape room, a treasure hunt, a puzzle trail or a mystery game for a birthday, a family night or a classroom.
+description: Turn a story and a list of puzzles into a printable escape-room kit for home, with numbered envelope fronts, clue cards, a cut-out cipher wheel, lock code cards, a host guide with the solution chain and hints, and a final reveal card, as one HTML file the user prints or saves as PDF. Use when the user wants an escape room, a treasure hunt, a puzzle trail or a mystery game for a birthday, a family night or a classroom.
 license: MIT
 metadata:
   author: isatimur
