@@ -1,0 +1,71 @@
+{
+  "title": "The Case of the Vanished Cake",
+  "tagline": "A birthday cake has disappeared from Maple Street. Detectives, to your desks.",
+  "story": "Ten minutes ago a chocolate cake stood on the kitchen table. Now there is only a plate and a trail of crumbs. Detective Moss left four clues before she went out. Crack them all and find the cake.",
+  "players": "2 to 6 detectives",
+  "minutes": 40,
+  "ages": "Ages 7 and up",
+  "theme": "casefile",
+  "seed": 4,
+  "puzzles": [
+    {
+      "id": "torn-note",
+      "type": "jigsaw-note",
+      "title": "The torn note",
+      "story": "Somebody tore the note into pieces. Tape it back together and read it.",
+      "answer": "CHECK THE FRIDGE DOOR",
+      "pieces": 9,
+      "start": true,
+      "unlocks": "fridge-lock",
+      "hints": ["Start with the corners.", "The words run in lines from left to right."]
+    },
+    {
+      "id": "fridge-lock",
+      "type": "number-lock",
+      "title": "The fridge combination",
+      "story": "The lock on the fridge note has four digits. Solve the riddle to get them.",
+      "riddle": "Take the legs of a cat, the sides of a stop sign, the eyes on your face and the moons in our sky.",
+      "answer": "4821",
+      "unlocks": "crumbs",
+      "hints": ["A stop sign has eight sides.", "Write the four numbers side by side."]
+    },
+    {
+      "id": "crumbs",
+      "type": "word-search",
+      "title": "The crumb trail",
+      "story": "Cross out the baking words. The leftover letters name the place where the crumbs lead.",
+      "answer": "BAKERY",
+      "words": ["FLOUR", "SUGAR", "BUTTER", "EGGS", "CREAM", "ICING"],
+      "unlocks": "town-map",
+      "hints": ["Look for the long words first."]
+    },
+    {
+      "id": "town-map",
+      "type": "map-coordinates",
+      "title": "Map of Maple Street",
+      "story": "Detective Moss marked the squares that spell the hiding place.",
+      "answer": "OVEN",
+      "places": [
+        { "name": "Bakery", "at": "C3", "icon": "house" },
+        { "name": "Park", "at": "F2", "icon": "tree" },
+        { "name": "Town hall", "at": "A5", "icon": "tower" }
+      ],
+      "unlocks": "last-wheel",
+      "hints": ["Follow the squares in order."]
+    },
+    {
+      "id": "last-wheel",
+      "type": "cipher-wheel",
+      "title": "The final message",
+      "story": "The last note is in code. The key is printed on the card.",
+      "answer": "THE CAKE IS SAFE",
+      "shift": 5,
+      "unlocks": "reveal",
+      "hints": ["Line up the A of the small disc with the F of the big disc."]
+    }
+  ],
+  "reveal": {
+    "title": "Case closed",
+    "text": "The cake sits in the oven, safe and warm. Detective Moss hid it to keep it away from the dog. Blow out the candles, detectives. You earned it."
+  }
+}

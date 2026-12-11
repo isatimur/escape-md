@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/escape-md/main/schema/escape-md.schema.json",
+  "title": "Escape kit",
+  "description": "A story and its puzzles, rendered to a printable escape-room kit.",
+  "type": "object",
+  "required": ["title", "story", "puzzles", "reveal"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 80, "description": "The name of the game." },
+    "tagline": { "type": "string", "maxLength": 140, "description": "One line under the title." },
+    "story": { "type": "string", "minLength": 1, "maxLength": 900, "description": "The opening story. The host reads it aloud." },
+    "players": { "type": "string", "maxLength": 30, "description": "For example \"2 to 5 players\"." },
+    "minutes": { "type": "integer", "minimum": 5, "maximum": 240, "description": "How long the game takes." },
+    "ages": { "type": "string", "maxLength": 20, "description": "For example \"Ages 8 and up\"." },
+    "setup": {
+      "type": "array",
+      "maxItems": 8,
+      "items": { "type": "string", "minLength": 1, "maxLength": 140 },
+      "description": "Extra lines for the setup checklist."
+    },
+    "puzzles": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "description": "The puzzles in play order. Envelope numbers follow the order of this list.",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "answer"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,30}$", "description": "Lower-case letters, digits and hyphens." },
+          "type": { "enum": ["cipher-wheel", "number-lock", "word-search", "map-coordinates", "symbol-substitution", "jigsaw-note"] },
+          "title": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "story": { "type": "string", "maxLength": 280, "description": "The text on the clue card." },
+          "answer": { "type": "string", "minLength": 1, "maxLength": 240, "description": "What the players find. For a number lock it is the code." },
+          "unlocks": { "type": "string", "description": "The id of the puzzle this answer opens, or \"reveal\" for the final card." },
+          "clueFrom": { "type": "string", "description": "The id of an earlier puzzle whose answer gives the key or the code." },
+          "start": { "type": "boolean", "description": "True when the envelope sits on the table at the start." },
+          "hints": { "type": "array", "maxItems": 3, "items": { "type": "string", "minLength": 1, "maxLength": 200 } },
+          "hide": { "type": "string", "maxLength": 100, "description": "Where the host hides this envelope." },
+          "shift": { "type": "integer", "minimum": 1, "maximum": 25, "description": "Cipher wheel: the key, printed on the card when no clueFrom sets it." },
+          "riddle": { "type": "string", "maxLength": 280, "description": "Number lock: a riddle whose answer is the code." },
+          "words": { "type": "array", "minItems": 3, "maxItems": 10, "items": { "type": "string" }, "description": "Word search: the words to find. The hidden answer stays off the list." },
+          "places": {
+            "type": "array",
+            "maxItems": 6,
+            "description": "Map: landmarks on squares A1 to H6.",
+            "items": {
+              "type": "object",
+              "required": ["name", "at"],
+              "additionalProperties": false,
+              "properties": {
+                "name": { "type": "string", "maxLength": 20 },
+                "at": { "type": "string", "pattern": "^[A-Ha-h][1-6]$" },
+                "icon": { "enum": ["tree", "house", "tower", "mountain", "boat", "well"] }
+              }
+            }
+          },
+          "pieces": { "enum": [6, 9, 12], "description": "Jigsaw note: how many pieces." }
+        }
+      }
+    },
+    "reveal": {
+      "type": "object",
+      "required": ["title", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "text": { "type": "string", "minLength": 1, "maxLength": 500 }
+      },
+      "description": "The final card."
+    },
+    "theme": { "enum": ["lantern", "casefile", "starship", "storybook", "manor"], "default": "lantern" },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Labels exist in en, ru and ar; other languages get English labels. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    },
+    "seed": { "type": "integer", "minimum": 0, "maximum": 999999, "description": "Changes the layout of grids and symbols. The same seed gives the same kit." }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "escape-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent a story, get a printable escape-room kit for home. Install via /plugin marketplace add isatimur/escape-md or npx skills add isatimur/escape-md.",
+  "plugins": [
+    {
+      "name": "escape-md",
+      "source": "./",
+      "description": "escape-md skill: story → puzzle chain → JSON → validate → theme previews → one printable escape-room kit.",
+      "homepage": "https://isatimur.github.io/escape-md/",
+      "license": "MIT",
+      "keywords": ["escape-room", "puzzles", "printable", "agent-skill"]
+    }
+  ]
+}

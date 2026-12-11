@@ -1,0 +1,55 @@
+{
+  "name": "escape-md",
+  "version": "0.1.0",
+  "description": "Give your agent a story, get a printable escape-room kit for home. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "escape-md": "cli/escape-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "skill-kit check",
+    "print-check": "skill-kit print-check",
+    "site": "node scripts/build-site.mjs",
+    "og": "skill-kit og",
+    "shots": "skill-kit shots"
+  },
+  "devDependencies": {
+    "skill-kit": "github:isatimur/skill-kit#v1"
+  },
+  "skill-kit": {
+    "iconBg": "#17100a"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "escape-room",
+    "puzzles",
+    "printable",
+    "family",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/escape-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/escape-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/escape-md/issues"
+  },
+  "license": "MIT"
+}

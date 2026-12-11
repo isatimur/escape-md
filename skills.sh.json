@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Escape",
+      "description": "Give your agent a story, get a printable escape-room kit for home.",
+      "skills": ["escape-md"]
+    }
+  ]
+}

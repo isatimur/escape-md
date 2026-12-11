@@ -1,0 +1,58 @@
+{
+  "title": "Lost Signal on Kepler Station",
+  "tagline": "Power is failing on the station. Restore the beacon before the lights go out.",
+  "story": "You are the repair crew of Kepler Station. A storm of space dust has cut the power and silenced the beacon. Fix the airlock, decode the last message from the captain and send the signal home.",
+  "players": "2 to 4 players",
+  "minutes": 35,
+  "ages": "Ages 9 and up",
+  "theme": "starship",
+  "seed": 23,
+  "puzzles": [
+    {
+      "id": "power",
+      "type": "number-lock",
+      "title": "Power panel",
+      "story": "Count the pictures on the panel. The count of each kind is one digit of the code.",
+      "answer": "317",
+      "start": true,
+      "unlocks": "captain-log",
+      "hints": ["Count one kind of picture at a time.", "Read the kinds in the order of the key row."]
+    },
+    {
+      "id": "captain-log",
+      "type": "cipher-wheel",
+      "title": "Captain's log",
+      "story": "The captain scrambled the last log. The key is printed on the card.",
+      "answer": "SEND IT TO EARTH",
+      "shift": 7,
+      "unlocks": "star-chart",
+      "hints": ["Set the small disc so its A sits under the letter H."]
+    },
+    {
+      "id": "star-chart",
+      "type": "map-coordinates",
+      "title": "Star chart",
+      "story": "Visit the stars in the order on the card. Each star holds a letter.",
+      "answer": "ORBIT",
+      "places": [
+        { "name": "Station", "at": "D3", "icon": "tower" },
+        { "name": "Red moon", "at": "G2", "icon": "mountain" }
+      ],
+      "unlocks": "hatch",
+      "hints": ["Write the letters in a row."]
+    },
+    {
+      "id": "hatch",
+      "type": "symbol-substitution",
+      "title": "Hatch glyphs",
+      "story": "The hatch speaks in alien glyphs. The glyph key hangs on the wall of the station.",
+      "answer": "OPEN THE HATCH",
+      "unlocks": "reveal",
+      "hints": ["Match each glyph to a letter.", "The message has three words."]
+    }
+  ],
+  "reveal": {
+    "title": "Beacon online",
+    "text": "The beacon flares and a signal races toward Earth. Mission control answers within seconds: well done, crew. Kepler Station is safe."
+  }
+}

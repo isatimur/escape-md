@@ -1,0 +1,72 @@
+{
+  "title": "The Lighthouse Lamp",
+  "tagline": "Someone has taken the lamp from Saltmarsh Light. Find it before the fog rolls in.",
+  "story": "The keeper of Saltmarsh Light has gone to town for the day, and the great lamp is missing from the tower. He left a trail of envelopes behind. Follow it, solve each puzzle in order, and light the lamp again before dusk.",
+  "players": "2 to 5 players",
+  "minutes": 45,
+  "ages": "Ages 8 and up",
+  "theme": "lantern",
+  "seed": 11,
+  "setup": ["Hide envelope 1 on the table and keep the others in the order of their numbers.", "Put the cipher wheel in envelope 2 and the symbol key in envelope 3."],
+  "puzzles": [
+    {
+      "id": "sea-map",
+      "type": "map-coordinates",
+      "title": "The keeper's sea chart",
+      "story": "The keeper marked a route across his chart. Every square hides a letter.",
+      "answer": "TIDE",
+      "start": true,
+      "unlocks": "keeper-wheel",
+      "places": [
+        { "name": "Old pier", "at": "B2", "icon": "boat" },
+        { "name": "The lighthouse", "at": "F1", "icon": "tower" },
+        { "name": "Gull rock", "at": "G5", "icon": "mountain" },
+        { "name": "Fisher's well", "at": "C5", "icon": "well" }
+      ],
+      "hints": ["Read the squares in the order of the list.", "Write each letter down as you go."]
+    },
+    {
+      "id": "keeper-wheel",
+      "type": "cipher-wheel",
+      "title": "The keeper's secret note",
+      "story": "The note is written in code. The word you just found tells you where to set the wheel.",
+      "answer": "LOOK IN THE LOGBOOK",
+      "clueFrom": "sea-map",
+      "unlocks": "logbook",
+      "hints": ["Turn the small disc until its A sits under the first letter of the word from the chart.", "Read each coded letter on the big disc and find the plain letter under it."]
+    },
+    {
+      "id": "logbook",
+      "type": "word-search",
+      "title": "The weather logbook",
+      "story": "Cross out every word on the list. The letters left over spell the secret word.",
+      "answer": "BEACON",
+      "words": ["GULL", "ROPE", "SHELL", "WAVE", "BOAT", "FOG", "SAIL"],
+      "unlocks": "lamp-symbols",
+      "hints": ["Words run across, down and on the diagonal.", "Seven words hide in the grid."]
+    },
+    {
+      "id": "lamp-symbols",
+      "type": "symbol-substitution",
+      "title": "Signal flags",
+      "story": "The keeper used his own signal flags. The key is on the logbook page.",
+      "answer": "SEVEN FOUR TWO",
+      "unlocks": "lamp-lock",
+      "hints": ["Match each flag to a letter with the key card.", "The message spells three numbers."]
+    },
+    {
+      "id": "lamp-lock",
+      "type": "number-lock",
+      "title": "The lamp cabinet",
+      "story": "Set the three numbers on the padlock, in the order you read them.",
+      "answer": "742",
+      "clueFrom": "lamp-symbols",
+      "unlocks": "reveal",
+      "hints": ["Write the numbers as digits, side by side."]
+    }
+  ],
+  "reveal": {
+    "title": "The lamp shines again",
+    "text": "The cabinet swings open, and there is the great lamp, wrapped in a warm blanket. The keeper only took it away to polish it. Light it, and let every ship see Saltmarsh Light tonight."
+  }
+}

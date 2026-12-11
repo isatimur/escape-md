@@ -1,0 +1,56 @@
+{
+  "title": "The Dragon's Tea Party",
+  "tagline": "A shy little dragon wants to host a tea party. Help her find the missing teapot.",
+  "story": "Ember the dragon has invited all her friends for tea, but her teapot has gone missing. Follow her notes through the garden and help her pour the first cup.",
+  "players": "1 to 4 little explorers",
+  "minutes": 30,
+  "ages": "Ages 6 and up",
+  "theme": "storybook",
+  "seed": 7,
+  "puzzles": [
+    {
+      "id": "honey",
+      "type": "word-search",
+      "title": "The honey jar",
+      "story": "Find the garden words. The letters left over spell what Ember loves best.",
+      "answer": "HONEY",
+      "words": ["BEE", "FLOWER", "SUN", "LEAF", "BUTTERFLY"],
+      "start": true,
+      "unlocks": "cake",
+      "hints": ["Find the longest word first."]
+    },
+    {
+      "id": "cake",
+      "type": "number-lock",
+      "title": "The cake box",
+      "story": "Count the pictures on the card to open the cake box.",
+      "answer": "352",
+      "unlocks": "garden-note",
+      "hints": ["Count one kind of picture at a time."]
+    },
+    {
+      "id": "garden-note",
+      "type": "jigsaw-note",
+      "title": "The torn garden note",
+      "story": "Ember dropped her note in the wind. Put the pieces back together.",
+      "answer": "UNDER THE OAK TREE",
+      "pieces": 6,
+      "unlocks": "teapot-wheel",
+      "hints": ["The pieces fit like a puzzle: look for the edges."]
+    },
+    {
+      "id": "teapot-wheel",
+      "type": "cipher-wheel",
+      "title": "The teapot message",
+      "story": "The first letter of the first secret word shows where to turn the wheel.",
+      "answer": "THE TEAPOT IS HERE",
+      "clueFrom": "honey",
+      "unlocks": "reveal",
+      "hints": ["The first letter of HONEY is H. Put the small A under it."]
+    }
+  ],
+  "reveal": {
+    "title": "Tea time!",
+    "text": "Under the old oak tree sits the little teapot, warm and full of mint tea. Ember hugs you with her tiny wings. Let the party begin."
+  }
+}

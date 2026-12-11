@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape · Give your agent a story, get a printable escape-room kit for home.</title>
+<meta name="description" content="Give your agent a story, get a printable escape-room kit for home. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/escape-md/">
+<meta name="theme-color" content="#120c07">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Escape">
+<meta property="og:description" content="Give your agent a story, get a printable escape-room kit for home.">
+<meta property="og:url" content="https://isatimur.github.io/escape-md/">
+<meta property="og:image" content="https://isatimur.github.io/escape-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Escape: Give your agent a story, get a printable escape-room kit for home.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Escape home">escape</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/escape-md">GitHub</a></li>
+        <li><a class="nav-cta" href="#install">Get started</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="hero-title">A printable escape room for your home.</h1>
+        <p class="lede">Give your agent a story, get a printable escape-room kit for home. An open-source agent skill and zero-dependency CLI.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-quiet" href="examples/lighthouse-lamp-lantern.html">Open a sample kit</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/escape-md help</code></p>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="lamp" aria-hidden="true"><span class="lamp-top"></span><span class="lamp-cage"></span><span class="lamp-glass"></span><span class="lamp-base"></span></div>
+      <span class="prop p-env4"><img src="shots/prop-env-4.png" width="506" height="488" alt=""></span>
+      <span class="prop p-env3"><img src="shots/prop-env-3.png" width="506" height="488" alt=""></span>
+      <span class="prop p-env2"><img src="shots/prop-env-2.png" width="506" height="488" alt=""></span>
+      <a class="prop p-env1" href="examples/lighthouse-lamp-lantern.html"><img src="shots/prop-env-1.png" width="506" height="488" alt="Envelope number 1 from the Lighthouse Lamp kit: kraft paper, a numbered label and a red wax seal"></a>
+      <span class="prop p-card-a"><img src="shots/prop-card-symbols.png" width="1056" height="753" alt=""></span>
+      <span class="prop p-card-b"><img src="shots/prop-card-words.png" width="1056" height="753" alt=""></span>
+      <span class="prop p-card-c"><img src="shots/prop-card-map.png" width="1056" height="753" alt="A clue card with a lettered sea chart, a route and a place to write the answer"></span>
+      <a class="prop p-wheel" href="examples/lighthouse-lamp-lantern.html"><img src="shots/prop-wheel.png" width="960" height="960" alt="The cipher wheel, two discs held by a brass pin"></a>
+      <span class="prop p-lock"><img src="shots/prop-env-final.png" width="506" height="488" alt="The last envelope, sealed with a star and three boxes for a lock code"></span>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three steps from a story to a game night.</h2>
+      <ol class="steps">
+        <li>
+          <h3>Tell the story</h3>
+          <p>Describe the plot and the puzzles in plain words. Your agent writes a small JSON file: each puzzle has a type, an answer, and the clue that leads to it.</p>
+        </li>
+        <li>
+          <h3>The agent checks the chain</h3>
+          <p>The engine proves every puzzle is reachable, nothing waits on itself, and every code comes from something the players hold. It encodes the ciphers and checks that they decode.</p>
+        </li>
+        <li>
+          <h3>Print, cut, play</h3>
+          <p>You get one HTML file: envelope fronts, clue cards, a cut-out cipher wheel, lock code cards, a host guide with hints, and a final reveal card.</p>
+        </li>
+      </ol>
+      <p class="say">&ldquo;Make a 40-minute escape room for my two kids, about a missing birthday cake. Five puzzles, a cipher wheel, a number lock.&rdquo;<span>What you say to your agent</span></p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="box-title">
+    <div class="wrap box">
+      <div>
+        <p class="eyebrow">What is in the box</p>
+        <h2 id="box-title">Everything the table needs, on plain paper.</h2>
+        <ul>
+          <li><b>Numbered envelope fronts.</b> Cut, glue, seal. Each says how it opens.</li>
+          <li><b>Clue cards.</b> Word searches, maps, symbol codes, cut-up notes, counting pictures.</li>
+          <li><b>A cipher wheel.</b> Two discs and a split pin. The key comes from an earlier answer.</li>
+          <li><b>Lock code cards.</b> For the padlock, or to check a guess.</li>
+          <li><b>A host guide.</b> The solution chain, a setup checklist, and hints for each puzzle.</li>
+          <li><b>A final reveal card.</b> The ending, read aloud.</li>
+        </ul>
+      </div>
+      <div class="box-art" aria-hidden="true">
+        <span class="prop b-card"><img src="shots/prop-card-words.png" width="1056" height="753" alt="" loading="lazy"></span>
+        <span class="prop b-wheel"><img src="shots/prop-wheel.png" width="960" height="960" alt="" loading="lazy"></span>
+        <span class="prop b-env"><img src="shots/prop-env-2.png" width="506" height="488" alt="" loading="lazy"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="eyebrow">Themes</p>
+      <h2 id="themes-title">Five rooms, five typefaces.</h2>
+      <p class="section-lede">Every image is real output from the engine. Open one to see the whole kit.</p>
+      <div class="themes">
+        <figure>
+          <a class="shot" href="examples/lighthouse-lamp-lantern.html"><img src="shots/lantern.jpg" width="1191" height="1685" loading="lazy" alt="Lantern theme: parchment cards, stencil capitals and a red stamp"></a>
+          <figcaption><b>lantern</b> <span>Aged parchment, kraft envelopes, stencil capitals.</span></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/birthday-cake-case-casefile.html"><img src="shots/casefile.jpg" width="1191" height="1685" loading="lazy" alt="Casefile theme: manila cards with black label bars"></a>
+          <figcaption><b>casefile</b> <span>Evidence folder: manila cards, black label bars, hazard tape.</span></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/signal-from-orbit-starship.html"><img src="shots/starship.jpg" width="1191" height="1685" loading="lazy" alt="Starship theme: a blueprint grid with navy labels and orange alerts"></a>
+          <figcaption><b>starship</b> <span>Ship console: blueprint grid, wide capitals, orange alerts.</span></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/dragon-tea-party-storybook.html"><img src="shots/storybook.jpg" width="1191" height="1685" loading="lazy" alt="Storybook theme: round letters in teal and coral"></a>
+          <figcaption><b>storybook</b> <span>Round letters, sunny envelopes, teal and coral. For younger players.</span></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/tayna-biblioteki-manor.html"><img src="shots/manor.jpg" width="1191" height="1685" loading="lazy" alt="Manor theme with Russian text: ivory cards in gold frames"></a>
+          <figcaption><b>manor</b> <span>Ivory and gold frames, italic serifs, green envelopes. Shown in Russian.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="eyebrow">Install</p>
+      <h2 id="install-title">Add it to your agent in one line.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/escape-md
+/plugin install escape-md@escape-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/escape-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/escape-md validate story.json
+npx github:isatimur/escape-md render story.json</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. The render writes <code>story.html</code> next to your file. Open it in a browser and print at 100%, or run <code>pdf</code> when Playwright is present.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="eyebrow">Examples</p>
+      <h2 id="examples-title">Five stories to start from.</h2>
+      <p class="section-lede">Each story is a JSON file in the repository. All names and places are invented.</p>
+      <ul class="examples">
+        <li><span class="meta">Lantern · 5 puzzles · 45 min</span><h3>The Lighthouse Lamp</h3><p>A chart, a keeper's cipher, a word search, signal flags and a padlock.</p><div class="links"><a href="examples/lighthouse-lamp-lantern.html">Open the kit</a><a href="https://github.com/isatimur/escape-md/blob/main/examples/lighthouse-lamp.json">JSON</a></div></li>
+        <li><span class="meta">Casefile · 5 puzzles · 40 min</span><h3>The Case of the Vanished Cake</h3><p>A torn note, a riddle lock, crumbs, a town map and a final cipher.</p><div class="links"><a href="examples/birthday-cake-case-casefile.html">Open the kit</a><a href="https://github.com/isatimur/escape-md/blob/main/examples/birthday-cake-case.json">JSON</a></div></li>
+        <li><span class="meta">Starship · 4 puzzles · 35 min</span><h3>Lost Signal on Kepler Station</h3><p>A power panel, a captain's log, a star chart and alien glyphs.</p><div class="links"><a href="examples/signal-from-orbit-starship.html">Open the kit</a><a href="https://github.com/isatimur/escape-md/blob/main/examples/signal-from-orbit.json">JSON</a></div></li>
+        <li><span class="meta">Storybook · 4 puzzles · 30 min</span><h3>The Dragon's Tea Party</h3><p>A gentle game for ages 6 and up: honey, cake and a lost teapot.</p><div class="links"><a href="examples/dragon-tea-party-storybook.html">Open the kit</a><a href="https://github.com/isatimur/escape-md/blob/main/examples/dragon-tea-party.json">JSON</a></div></li>
+        <li><span class="meta">Manor · 4 puzzles · 40 min · Russian</span><h3>Тайна старой библиотеки</h3><p>The same engine in Cyrillic: a cut-up note, a lock, symbols and a word search.</p><div class="links"><a href="examples/tayna-biblioteki-manor.html">Open the kit</a><a href="https://github.com/isatimur/escape-md/blob/main/examples/tayna-biblioteki.json">JSON</a></div></li>
+        <li class="next"><span class="meta">Yours · any length up to 8 puzzles</span><h3>Your story next</h3><p>Tell your agent the plot. It picks the puzzle types and checks the chain.</p><div class="links"><a href="https://github.com/isatimur/escape-md/blob/main/skills/escape-md/references/schema.md">The JSON format</a><a href="#install">Install</a></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">escape</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/escape-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
